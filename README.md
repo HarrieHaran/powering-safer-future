@@ -17,7 +17,7 @@ This project is a web page focused on renewable energy and climate change awaren
 - CSS3
 - JavaScript
 - Bootstrap 3.4.1
-- Drupal (if applicable)
+
 📝 Usage
 
 Simply open `index.html` in a web browser to view the website.
